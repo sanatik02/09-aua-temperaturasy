@@ -11,6 +11,7 @@
   "wind_errors": 38,
   "gaps": 544,
   "missing_values": 0,
+  "mean_correction": 1.2249829769134521,
   "windows": [
     34800,
     17119,
